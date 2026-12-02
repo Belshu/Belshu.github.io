@@ -1,5 +1,5 @@
 ---
-title: "Bienvenida a mi portfolio"
+title: "Bienvenido a mi portfolio"
 date: 2026-12-02 18:00:00 +0100
 categories: [Blog]
 tags: [portfolio, jekyll]

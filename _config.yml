@@ -28,7 +28,7 @@ social:
 
 theme_mode: dark
 
-avatar:
+avatar: /assets/img/commons/Avatar.jpg
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
