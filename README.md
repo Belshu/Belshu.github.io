@@ -1,77 +1,52 @@
-<!-- markdownlint-disable-next-line -->
-<div align="center">
+# 💻 Belshu | Portfolio & Blog
 
-  <!-- markdownlint-disable-next-line -->
-  # Chirpy Jekyll Theme
+Bienvenido a mi portfolio personal y blog técnico, un espacio dedicado a documentar mi trayectoria como estudiante de Ingeniería Informática y mi evolución en el desarrollo de software.
 
-  A minimal, responsive, and feature-rich Jekyll theme for technical writing.
+Este sitio reúne proyectos académicos, iniciativas personales y publicaciones relacionadas con la informática, la programación y la inteligencia artificial.
 
-  [![CI][badge-ci]][ci]&nbsp;
-  [![Codacy Badge][badge-codacy]][codacy]&nbsp;
-  [![GitHub license][badge-license]][license]&nbsp;
-  [![Gem Version][badge-gem]][gem]&nbsp;
-  [![Open in Dev Containers][badge-open-container]][open-container]
+🌐 **Visita mi página web:** [belshu.github.io](https://belshu.github.io/)
 
-  [**Live Demo** →][demo]
+## 📖 Sobre este repositorio
 
-  [![Devices Mockup](https://chirpy-img.netlify.app/commons/devices-mockup.png)][demo]
+Este repositorio contiene el código fuente de mi página web personal, desarrollada mediante Jekyll y alojada en GitHub Pages.
 
-</div>
+Su objetivo es servir como portfolio y espacio de documentación, donde compartir proyectos, conocimientos adquiridos y experiencias durante mi formación y futuro recorrido profesional.
 
-## Features
+## 📂 Contenido
 
-- **Design & UX** - Responsive layout, Dark/Light modes, Localized UI language,
-  and Dark mode images.
-- **Content Management** - Pinned posts, Hierarchical categories, Trending tags,
-  Auto-generated Table of Contents, and Last modified dates.
-- **Rich Text Support** - Syntax highlighting, Mathematical expressions, Mermaid
-  diagrams & flowcharts, and Embedded media.
-- **Interactivity & Outreach** - Built-in search, Multiple comment systems, and
-  Atom feeds.
-- **System & Optimization** - PWA support, integrated Web analytics, and
-  advanced SEO performance.
+La página web se divide en diferentes apartados:
 
-## Documentation
+- **Sobre mí:** presentación, formación e intereses.
+- **Proyectos académicos:** trabajos y prácticas desarrollados durante mi formación universitaria.
+- **Proyectos personales:** aplicaciones e iniciativas de desarrollo propias.
+- **Blog técnico:** artículos, documentación y experiencias de aprendizaje.
 
-To learn how to use, develop, and upgrade the project, please refer to the
-[Wiki][wiki].
+## 🎓 Sobre los proyectos académicos
 
-## Contributing
+Los proyectos identificados como académicos han sido desarrollados en el contexto de mis estudios universitarios, siguiendo los requisitos y objetivos de las asignaturas correspondientes.
 
-Contributions (_pull requests_, _issues_, and _discussions_) are what make the
-open-source community such an amazing place to learn, inspire, and create. Any
-contributions you make are greatly appreciated.
-For details, please refer to our [Contributing Guidelines][contribute-guide].
+En aquellos realizados de manera colaborativa, se reconocerá la autoría compartida y se especificará, cuando corresponda, mi contribución individual.
 
-## Credits
+Los proyectos personales se presentan de manera independiente, diferenciándose de los trabajos universitarios.
 
-This project is built on the [Jekyll][jekyllrb] ecosystem and integrates a
-collection of [excellent libraries][lib]. Its avatar and favicon are sourced
-from [ClipartMAX][clipartmax].
+## 🛠️ Tecnologías utilizadas
 
-Furthermore, thanks to everyone who contributed to the development of this project!
+- **Jekyll:** generador de sitios web estáticos.
+- **Chirpy:** plantilla utilizada como base del diseño.
+- **GitHub Pages:** alojamiento y publicación de la página web.
+- **Markdown:** redacción de contenido y documentación.
+- **HTML, CSS y Liquid:** estructura y personalización del sitio.
 
-[![all-contributors][contributors-avatar]][contributors]
+## 📌 Estado del proyecto
 
-## License
+🚧 En constante desarrollo.
 
-This project is licensed under the [MIT License][license].
+El contenido y diseño de esta página se actualizarán progresivamente conforme avance mi formación, desarrolle nuevos proyectos y adquiera nuevos conocimientos.
 
-[badge-ci]: https://img.shields.io/github/actions/workflow/status/cotes2020/jekyll-theme-chirpy/ci.yml?logo=github
-[badge-codacy]: https://img.shields.io/codacy/grade/4e556876a3c54d5e8f2d2857c4f43894?logo=codacy
-[badge-license]: https://img.shields.io/github/license/cotes2020/jekyll-theme-chirpy?color=goldenrod
-[badge-gem]: https://img.shields.io/gem/v/jekyll-theme-chirpy?&logo=RubyGems&logoColor=ghostwhite&label=gem&color=orange
-[badge-open-container]: https://img.shields.io/badge/Dev_Containers-Open-deepskyblue?logo=linuxcontainers
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[ci]: https://github.com/cotes2020/jekyll-theme-chirpy/actions/workflows/ci.yml?query=event%3Apush+branch%3Amaster
-[codacy]: https://app.codacy.com/gh/cotes2020/jekyll-theme-chirpy/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade
-[license]: https://github.com/cotes2020/jekyll-theme-chirpy/blob/master/LICENSE
-[open-container]: https://vscode.dev/redirect?url=vscode://ms-vscode-remote.remote-containers/cloneInVolume?url=https://github.com/cotes2020/jekyll-theme-chirpy
-[jekyllrb]: https://jekyllrb.com/
-[clipartmax]: https://www.clipartmax.com/middle/m2i8b1m2K9Z5m2K9_ant-clipart-childrens-ant-cute/
-[demo]: https://cotes2020.github.io/chirpy-demo/
-[wiki]: https://github.com/cotes2020/jekyll-theme-chirpy/wiki
-[contribute-guide]: https://github.com/cotes2020/jekyll-theme-chirpy/blob/master/docs/CONTRIBUTING.md
-[contributors]: https://github.com/cotes2020/jekyll-theme-chirpy/graphs/contributors
-[contributors-avatar]: https://contrib.rocks/image?repo=cotes2020/jekyll-theme-chirpy&columns=16&max=112
-[lib]: https://github.com/cotes2020/chirpy-static-assets
+## 🙏 Créditos
+
+Este sitio está basado en la plantilla [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy), desarrollada por Cotes Chung y sus colaboradores.
+
+---
+
+*Un espacio para aprender, crear y transformar ideas en código.*
