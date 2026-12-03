@@ -13,8 +13,6 @@ image:
   alt: Interfaz principal de Soccer Team Manager
 ---
 
-## Sobre el proyecto
-
 **Soccer Team Manager** es una aplicación de escritorio desarrollada en Java que permite centralizar diferentes tareas relacionadas con la gestión de un club de fútbol, desde la administración de sus empleados hasta el registro de partidos y la gestión económica.
 
 Fue realizada entre abril y junio de 2025 como trabajo final de la asignatura de Programación Orientada a Objetos del Grado en Ingeniería Informática.

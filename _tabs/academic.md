@@ -59,6 +59,26 @@ Realizado como parte de la asignatura de Desarrollo de Aplicaciones Distribuidas
 
 ---
 
+## Academic Web Portal
+
+Aplicación web de gestión universitaria desarrollada mediante Java, Jakarta Servlets y Apache Tomcat, aplicando el patrón de arquitectura Modelo-Vista-Controlador (MVC).
+
+Realizada como parte de la asignatura de Desarrollo de Aplicaciones Distribuidas II, representa mi introducción al desarrollo backend, la gestión de peticiones HTTP, la autenticación y la aplicación de patrones de diseño en entornos web.
+
+**Tecnologías:** Java 21 · Apache Tomcat · Jakarta Servlets · JSP · HTTP · MVC
+
+| | |
+|---|---|
+| **Curso académico** | 2025/2026 |
+| **Área** | Desarrollo web y backend |
+| **Modalidad** | Proyecto académico colaborativo |
+| **Mi contribución** | Controlador MVC, autenticación y registro |
+| **Estado** | Entrega académica realizada |
+
+[Ver proyecto y demostración](/posts/academic-web-portal/) · [Código fuente](https://github.com/Belshu/Practica-DAD2/)
+
+---
+
 ## Próximamente
 
 Esta sección se irá ampliando con nuevos proyectos académicos, acompañados de documentación sobre su implementación, tecnologías y aprendizajes.
