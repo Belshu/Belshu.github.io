@@ -5,8 +5,6 @@ icon: fas fa-graduation-cap
 order: 2
 ---
 
-# Proyectos académicos
-
 En esta sección recopilo una selección de los proyectos y prácticas que he desarrollado durante mis estudios de Ingeniería Informática.
 
 El objetivo de este apartado es documentar los conocimientos adquiridos durante mi formación, las tecnologías utilizadas y las soluciones planteadas ante diferentes problemas de programación.
@@ -38,6 +36,26 @@ Tecnologías: Java 17 · Swing · AWT · iText · NetBeans
 | **Estado** | Finalizado |
 
 [Ver proyecto y demostración](/posts/soccer-team-manager/) · [Código fuente](https://github.com/Belshu/Soccer-team-manager)
+
+---
+
+## University Management System
+
+Sistema distribuido de gestión universitaria basado en una arquitectura cliente-servidor, desarrollado mediante sockets TCP y transferencia de objetos Java.
+
+Realizado como parte de la asignatura de Desarrollo de Aplicaciones Distribuidas I, representa mi introducción a la programación de redes, la concurrencia y la construcción de aplicaciones capaces de comunicarse entre sí.
+
+**Tecnologías:** Java 21 · TCP/IP · Sockets · Swing · Eclipse
+
+| | |
+|---|---|
+| **Curso académico** | 2025/2026 |
+| **Área** | Redes y sistemas distribuidos |
+| **Modalidad** | Proyecto académico colaborativo |
+| **Mi contribución** | Desarrollo principal del cliente y servidor |
+| **Estado** | Finalizado |
+
+[Ver proyecto y demostración](/posts/university-management-system/) · [Código fuente](https://github.com/Belshu/Cliente-Servidor)
 
 ---
 
