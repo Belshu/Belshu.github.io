@@ -24,18 +24,20 @@ El objetivo de este apartado es documentar los conocimientos adquiridos durante 
 
 ## Soccer Team Manager
 
-Proyecto académico orientado a la gestión de equipos de fútbol.
+Aplicación de escritorio orientada a la gestión deportiva, administrativa y económica de un club de fútbol.
 
-- **Tipo:** Proyecto universitario.
-- **Área:** Desarrollo de software.
+Desarrollada como trabajo final de la asignatura de Programación Orientada a Objetos, constituye uno de mis primeros proyectos de desarrollo de una aplicación completa con interfaz gráfica.
 
-### Descripción
+Tecnologías: Java 17 · Swing · AWT · iText · NetBeans
 
-Este proyecto forma parte de mi formación universitaria y representa una aplicación práctica de los conocimientos adquiridos durante la carrera.
+| | |
+|---|---|
+| **Año** | 2025 |
+| **Tecnologías** | Java 17, Swing, iText |
+| **Contribución principal** | Interfaces gráficas e integración de módulos |
+| **Estado** | Finalizado |
 
-### Repositorio
-
-[Consultar código fuente en GitHub](https://github.com/Belshu/Soccer-team-manager)
+[Ver proyecto y demostración](/posts/soccer-team-manager/) · [Código fuente](https://github.com/Belshu/Soccer-team-manager)
 
 ---
 
