@@ -13,6 +13,10 @@ image:
   alt: Interfaz principal de Academic Web Portal
 ---
 
+> **Código fuente del proyecto**
+>
+> [Consultar repositorio en GitHub](https://github.com/Belshu/Practica-DAD2/)
+
 **Academic Web Portal** es una aplicación web desarrollada en Java para la gestión de información universitaria, utilizando Apache Tomcat como servidor y aplicando el patrón de arquitectura Modelo-Vista-Controlador (MVC).
 
 El proyecto fue realizado durante el curso académico 2025/2026 como parte de la asignatura de Desarrollo de Aplicaciones Distribuidas II del Grado en Ingeniería Informática.

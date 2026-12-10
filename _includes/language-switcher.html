@@ -1,0 +1,75 @@
+
+{% assign target_path = '/' %}
+
+{% comment %}
+  Determine the equivalent page in the other language.
+{% endcomment %}
+
+{% if page.translation_path %}
+
+  {% assign target_path = page.translation_path %}
+
+{% else %}
+
+  {% assign matching_tab = site.tabs | where: 'url', page.url | first %}
+
+  {% if matching_tab %}
+    {% assign target_path = page.url %}
+
+  {% elsif page.layout == 'category' %}
+    {% assign target_path = '/categories/' %}
+
+  {% elsif page.layout == 'tag' %}
+    {% assign target_path = '/tags/' %}
+
+  {% endif %}
+
+{% endif %}
+
+{% comment %}
+  Language switcher.
+{% endcomment %}
+
+<div class="language-switcher w-100 d-flex align-items-center justify-content-center gap-2 mb-3"
+     role="group"
+     aria-label="{% if site.lang == 'en' %}Language{% else %}Idioma{% endif %}">
+
+  <i class="fas fa-globe" aria-hidden="true"></i>
+
+  {% if site.lang == 'en' %}
+
+    <a href="{{ target_path }}"
+       data-language="es"
+       lang="es"
+       hreflang="es"
+       aria-label="Español"
+       title="Español">
+      ES
+    </a>
+
+    <span class="text-muted">|</span>
+
+    <span class="fw-bold" aria-current="true" lang="en">
+      EN
+    </span>
+
+  {% else %}
+
+    <span class="fw-bold" aria-current="true" lang="es">
+      ES
+    </span>
+
+    <span class="text-muted">|</span>
+
+    <a href="{{ target_path | prepend: '/en' }}"
+       data-language="en"
+       lang="en"
+       hreflang="en"
+       aria-label="English"
+       title="English">
+      EN
+    </a>
+
+  {% endif %}
+
+</div>

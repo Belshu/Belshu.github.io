@@ -1,0 +1,27 @@
+# English version configuration
+
+lang: en
+
+baseurl: "/en"
+
+collections_dir: en
+
+tagline: Programming and various projects
+
+description: >-
+  Personal portfolio and technical blog.
+  Academic projects, software development,
+  artificial intelligence and learning.
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE
+  - purgecss.js
+  - "*.config.js"
+  - "package*.json"
+  - _posts
+  - _drafts

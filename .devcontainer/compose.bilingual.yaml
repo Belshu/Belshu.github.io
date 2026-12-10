@@ -1,0 +1,5 @@
+services:
+  jekyll:
+    command:
+      - bash
+      - /app/tools/build-bilingual.sh

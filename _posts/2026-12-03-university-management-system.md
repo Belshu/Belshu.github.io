@@ -13,6 +13,10 @@ image:
   alt: Representación del sistema cliente-servidor
 ---
 
+> **Código fuente del proyecto**
+>
+> [Consultar repositorio en GitHub](https://github.com/Belshu/Cliente-Servidor)
+
 **University Management System** es una aplicación distribuida desarrollada en Java para la gestión centralizada de información universitaria mediante una arquitectura cliente-servidor.
 
 El proyecto fue realizado durante el curso académico 2025/2026, como parte de la asignatura de Desarrollo de Aplicaciones Distribuidas I del Grado en Ingeniería Informática.

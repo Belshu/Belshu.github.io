@@ -9,12 +9,13 @@ layout:
 
 # The tabs of sidebar
 tabs:
-  # format: <filename_without_extension>: <value>
   home: Home
+  about: About Me
+  academic: Academic Projects
+  projects: Personal Projects
   categories: Categories
   tags: Tags
   archives: Archives
-  about: About
 
 # the text displayed in the search bar & search results
 search:

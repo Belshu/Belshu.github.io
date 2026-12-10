@@ -54,18 +54,10 @@
   {% endif %}
 
   <title>
-    {%- unless page.layout == 'home' -%}
-      {%- capture title -%}
-        {%- if page.collection == 'tabs' -%}
-          {%- assign tab_key = page.title | downcase -%}
-          {{- site.data.locales[include.lang].tabs[tab_key] -}}
-        {%- else -%}
-          {{- page.title -}}
-        {%- endif -%}
-      {%- endcapture -%}
-      {{- title | append: ' | ' -}}
-    {%- endunless -%}
-    {{- site.title -}}
+  {%- unless page.layout == 'home' -%}
+    {{- page.title | escape }} |
+  {% endunless -%}
+  {{- site.title | escape -}}
   </title>
 
   {% include_cached favicons.html %}

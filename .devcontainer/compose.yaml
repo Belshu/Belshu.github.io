@@ -22,6 +22,7 @@ services:
       BUNDLE_PATH: /app/vendor/bundle
       BUNDLE_APP_CONFIG: /tmp/bundle-config
       HUSKY: "0"
+      JEKYLL_CONFIG: "${JEKYLL_CONFIG:-_config.yml}"
 
     command:
       - bash
@@ -30,4 +31,4 @@ services:
         (bundle check || bundle install) &&
         npm install &&
         npm run build &&
-        exec bundle exec jekyll serve --host 0.0.0.0 --livereload --force_polling
+        exec bundle exec jekyll serve --host 0.0.0.0 --livereload --force_polling --config "$${JEKYLL_CONFIG}"

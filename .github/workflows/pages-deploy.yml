@@ -46,10 +46,37 @@ jobs:
           npm install
           npm run build
 
-      - name: Build site
-        run: bundle exec jekyll build --destination _site
+            - name: Build bilingual site
         env:
           JEKYLL_ENV: production
+        run: |
+          set -euo pipefail
+
+          EN_BUILD=$(mktemp -d)
+          trap 'rm -rf -- "$EN_BUILD"' EXIT
+
+          echo "Building Spanish version..."
+
+          bundle exec jekyll build \
+            --config _config.yml \
+            --destination _site
+
+          echo "Building English version..."
+
+          bundle exec jekyll build \
+            --config _config.yml,_config_en.yml \
+            --destination "$EN_BUILD"
+
+          echo "Combining both versions..."
+
+          rm -rf -- _site/en
+          mkdir -p _site/en
+          cp -a "$EN_BUILD/." _site/en/
+
+          test -f _site/index.html
+          test -f _site/en/index.html
+
+          echo "Bilingual build completed successfully!"
 
       - name: Test site
         run: |

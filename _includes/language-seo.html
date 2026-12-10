@@ -1,0 +1,50 @@
+
+{% assign alternate_path = nil %}
+{% assign current_path = page.url %}
+
+{% comment %}
+  Identify equivalent translated pages.
+{% endcomment %}
+
+{% if page.translation_path %}
+
+  {% assign alternate_path = page.translation_path %}
+
+{% elsif page.url == '/' or page.url == '/index.html' %}
+
+  {% assign current_path = '/' %}
+  {% assign alternate_path = '/' %}
+
+{% elsif page.collection == 'tabs' %}
+
+  {% assign alternate_path = page.url %}
+
+{% endif %}
+
+{% comment %}
+  Generate reciprocal hreflang references.
+{% endcomment %}
+
+{% if alternate_path %}
+
+  {% if site.lang == 'en' %}
+
+    {% assign es_path = alternate_path %}
+    {% assign en_path = current_path | prepend: '/en' %}
+
+  {% else %}
+
+    {% assign es_path = current_path %}
+    {% assign en_path = alternate_path | prepend: '/en' %}
+
+  {% endif %}
+
+  <link rel="alternate"
+        hreflang="es"
+        href="{{ site.url }}{{ es_path }}">
+
+  <link rel="alternate"
+        hreflang="en"
+        href="{{ site.url }}{{ en_path }}">
+
+{% endif %}
